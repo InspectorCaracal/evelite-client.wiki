@@ -1,4 +1,3 @@
-## Games using Evelite
 Evelite is designed to be customizable - so here's some examples of devs who have customized it!
 
 (**Want your game included?** Just message me on the Evennia discord or open an issue or something.)
